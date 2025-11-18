@@ -86,6 +86,12 @@ export function MessagingFeature() {
       title: "iOS Version",
       description: "Monitor your portfolio with live market data",
     },
+     {
+      imageT: "/CategoriesUI.png",
+      // image: ScreenUI4,
+      title: "Web Version",
+      description: "Access worldwide crypto markets 24/7",
+    },
   ]
 
   useEffect(() => {
