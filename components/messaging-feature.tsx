@@ -74,6 +74,18 @@ export function MessagingFeature() {
       title: "Web Version",
       description: "Access worldwide crypto markets 24/7",
     },
+        {
+      imageT: "/ui1.png",
+      // image: ScreenUI1,
+      title: "Andriod Version",
+      description: "Execute trades with professional-grade tools",
+    },
+    {
+      imageT: "/ui2.png",
+      // image: ScreenUI2,
+      title: "iOS Version",
+      description: "Monitor your portfolio with live market data",
+    },
   ]
 
   useEffect(() => {
@@ -112,7 +124,7 @@ export function MessagingFeature() {
                 return (
                   <div key={feature.title} className="flex gap-3 group cursor-pointer">
                     <div className="h-10 md:h-14 w-10 md:w-14 rounded-lg bg-transparent flex items-center justify-center flex-shrink-0 transition-transform duration-300 group-hover:-translate-y-1">
-                      <Image src={feature.imageT} alt={feature.title} width={40} height={40} className="w-fit h-fit mb-3 sm:mb-4" />
+                      <Image src={feature.imageT} alt={feature.title} width={40} height={40} className="w-fit h-fit mb-3 sm:mb-4" priority/>
                     </div>
                     <div>
                       <h3 className="font-semibold mb-1">{feature.title}</h3>
@@ -133,6 +145,7 @@ export function MessagingFeature() {
                   width={200}
                   height={60}
                   className="rounded-md"
+                  priority
                 />
               </Link>
               <Link href="#" className="block">
@@ -142,6 +155,7 @@ export function MessagingFeature() {
                   width={200}
                   height={60}
                   className="rounded-md"
+                  priority
                 />
               </Link>
               {/* </Button> */}
@@ -174,7 +188,7 @@ export function MessagingFeature() {
                         // height={6712}
                         width={280}
                         height={516}
-                        className="object-cover"
+                        className=" w-full object-cover"
                         priority
                       />
                     </div>
