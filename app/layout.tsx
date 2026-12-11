@@ -7,6 +7,8 @@ import "./globals.css"
 import ScrollToTopButton from "@/components/ScrollToTopButton/ScrollToTopButton"
 import { Footer } from "@/components/footer"
 import Navbar from "@/components/Navbar";
+import BrowserProtection from "@/components/BrowserProtection";
+import SnowfallEffect from "@/components/SnowfallEffect";
 
 
 export const metadata: Metadata = {
@@ -116,6 +118,8 @@ export default function RootLayout({
     <html lang="en">
       <body className={`w-full font-sans ${GeistSans.variable} ${GeistMono.variable}`}
         cz-shortcut-listen="true" >
+        {/* <BrowserProtection /> */}
+        <SnowfallEffect />
         <Navbar />
         <main>{children}</main>
         <Footer />

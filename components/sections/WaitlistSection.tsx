@@ -21,7 +21,7 @@ export function WaitlistSection({
         <div className="max-w-2xl mx-auto text-center">
           <SectionHeading
             align="center"
-            eyebrow="Project Waitlist"
+            eyebrow="EmilyAgros Waitlist"
             title="Get News and Updates on EmilyAgros."
             description="Enter your email address to receive launch updates, marketplace news, and early-access notices."
           />

@@ -12,7 +12,7 @@ import {
 } from '@/components/sections/FeaturedListings';
 import { FeaturesSection } from '@/components/sections/FeaturesSection';
 import { HowItWorks } from '@/components/sections/HowItWorks';
-import { AppShowcase } from '@/components/sections/AppShowcase';
+import { AppShowcase } from '@/components/sections/AppShowcase-old';
 import { MessagingFeature } from '@/components/sections/MessagingFeature';
 import { TestimonialsSection } from '@/components/sections/TestimonialsSection';
 import { DownloadSection } from '@/components/sections/DownloadSection';
@@ -67,11 +67,11 @@ export default function App() {
                     <ImpactSection />
                     <AboutSection onSelectCategory={setListingFilter} />
                     <MarketplaceCategories onSelectCategory={setListingFilter} />
-                    <FeaturedListings
+                    {/* <FeaturedListings
                         activeFilter={listingFilter}
                         onFilterChange={setListingFilter}
                         onMessageSeller={handleMessageSeller}
-                    />
+                    /> */}
                     <FeaturesSection />
                     <HowItWorks />
                     <AppShowcase />

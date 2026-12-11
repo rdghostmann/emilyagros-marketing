@@ -66,9 +66,9 @@ export function Footer() {
               Connecting buyers and sellers across livestock, animal feeds,
               veterinary medicines, fresh produce, and agricultural supplies.
             </p>
-            <p className="mt-3 text-[12.5px] text-[#858585]">
+            {/* <p className="mt-3 text-[12.5px] text-[#858585]">
               {CONTACT_INFO.address} · {CONTACT_INFO.hours}
-            </p>
+            </p> */}
           </div>
 
           <div className="lg:col-span-2">
@@ -108,8 +108,6 @@ export function Footer() {
                 [
                   { label: 'Buyer Guide', doc: 'buyer-guide' },
                   { label: 'Seller Guidelines', doc: 'seller-guide' },
-                  { label: 'Privacy Policy', doc: 'privacy' },
-                  { label: 'Terms of Service', doc: 'terms' },
                 ] as const
               ).map((item) => (
                 <li key={item.doc}>
@@ -126,6 +124,34 @@ export function Footer() {
                   </button>
                 </li>
               ))}
+              <li>
+                <a
+                  href="/privacy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-1.5 hover:text-[#292929] transition-colors"
+                >
+                  <ChevronRight
+                    className="h-3.5 w-3.5 text-[#16A34A] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-rotate-12 shrink-0"
+                    aria-hidden="true"
+                  />
+                  <span>Privacy Policy</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/terms"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-1.5 hover:text-[#292929] transition-colors"
+                >
+                  <ChevronRight
+                    className="h-3.5 w-3.5 text-[#16A34A] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-rotate-12 shrink-0"
+                    aria-hidden="true"
+                  />
+                  <span>Terms of Service</span>
+                </a>
+              </li>
             </ul>
           </div>
 
@@ -162,19 +188,6 @@ export function Footer() {
                   </a>
                 </li>
               ))}
-              <li>
-                <button
-                  type="button"
-                  onClick={() => scrollTo('#download')}
-                  className="group inline-flex items-center gap-1.5 hover:text-[#292929] transition-colors cursor-pointer"
-                >
-                  <ChevronRight
-                    className="h-3.5 w-3.5 text-[#16A34A] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-rotate-12 shrink-0"
-                    aria-hidden="true"
-                  />
-                  <span>Download iOS &amp; Android</span>
-                </button>
-              </li>
 
               {/* Social Icons */}
               <li className="pt-2 flex items-center gap-2.5">
@@ -188,17 +201,6 @@ export function Footer() {
                   className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-black/[0.08] bg-[#F7F8F6] text-[#525252] hover:bg-[#16A34A] hover:border-[#16A34A] hover:text-white transition-colors"
                 >
                   <Instagram className="h-4 w-4" aria-hidden="true" />
-                </a>
-                <a
-                  href="#contact"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    scrollTo('#contact');
-                  }}
-                  aria-label="EmilyAgros on LinkedIn"
-                  className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-black/[0.08] bg-[#F7F8F6] text-[#525252] hover:bg-[#16A34A] hover:border-[#16A34A] hover:text-white transition-colors"
-                >
-                  <Linkedin className="h-4 w-4" aria-hidden="true" />
                 </a>
                 <a
                   href="#contact"
@@ -226,20 +228,22 @@ export function Footer() {
         <div className="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-[12.5px] text-[#858585]">
           <p>© {currentYear} EmilyAgros. All rights reserved.</p>
           <div className="flex items-center gap-5">
-            <button
-              type="button"
-              onClick={() => setActiveDoc('privacy')}
+            <a
+              href="/privacy"
+              target="_blank"
+              rel="noopener noreferrer"
               className="hover:text-[#292929] transition-colors cursor-pointer"
             >
               Privacy
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveDoc('terms')}
+            </a>
+            <a
+              href="/terms"
+              target="_blank"
+              rel="noopener noreferrer"
               className="hover:text-[#292929] transition-colors cursor-pointer"
             >
               Terms
-            </button>
+            </a>
           </div>
         </div>
       </div>
