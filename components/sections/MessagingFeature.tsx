@@ -146,6 +146,7 @@ export function MessagingFeature({ focusedListing }: MessagingFeatureProps) {
                     placeholder="Try typing a sample enquiry..."
                     aria-label="Try typing a sample message to seller"
                     className="flex-1 rounded-full bg-[#F7F8F6] px-3.5 py-2 text-[11px] text-[#292929] placeholder:text-[#858585] focus:outline-none focus:ring-1 focus:ring-[#16A34A]"
+                    disabled
                   />
                   <button
                     type="submit"

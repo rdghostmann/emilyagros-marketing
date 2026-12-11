@@ -119,7 +119,7 @@ export function AppShowcase() {
           </div>
 
           {/* COLUMN 2 — App Screen Selector */}
-          <div className="space-y-5 lg:col-span-3">
+          <div className="hidden space-y-5 lg:col-span-3">
             <div>
               <span className="text-xs font-bold uppercase tracking-[0.18em] text-primary">
                 Inside the App
