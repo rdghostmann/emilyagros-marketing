@@ -15,9 +15,9 @@ export function WaitlistSection({
   return (
     <section
       id="waitlist"
-      className="bg-white py-16 lg:py-24 border-t border-black/[0.06]"
+      className="bg-white py-16 lg:py-24 border-t border-black/6"
     >
-      <div className="max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div className="max-w-2xl mx-auto text-center">
           <SectionHeading
             align="center"

@@ -1,6 +1,6 @@
 // HomePage.tsx
 "use client"
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 // import { Navbar } from '@/components/Navbar';
 import { HeroSection } from '@/components/sections/HeroSection';
 import { ImpactSection } from '@/components/sections/ImpactSection';
@@ -23,54 +23,23 @@ import { MotionConfig } from 'framer-motion';
 import Link from 'next/link';
 import { WaitlistModal } from '@/components/WaitlistModal';
 
-const WAITLIST_DISMISSED_KEY = 'emilyagros_waitlist_popup_shown';
-
 export default function App() {
     const [listingFilter, setListingFilter] = useState<ListingFilter>('all');
     const [focusedChatListing, setFocusedChatListing] =
         useState<SampleListing | null>(null);
     const [waitlistEmail, setWaitlistEmail] = useState<string | null>(null);
     const [waitlistModalOpen, setWaitlistModalOpen] = useState(false);
-    const hasTriggeredPopupRef = useRef(false);
 
     useEffect(() => {
-        try {
-            if (sessionStorage.getItem(WAITLIST_DISMISSED_KEY) === 'true') {
-                hasTriggeredPopupRef.current = true;
-            }
-        } catch {
-            // Ignore storage access errors in restricted contexts
-        }
-
-        const handleScroll = () => {
-            if (hasTriggeredPopupRef.current || waitlistEmail) return;
-            const scrollableHeight =
-                document.documentElement.scrollHeight - window.innerHeight;
-            if (scrollableHeight <= 0) return;
-
-            if (window.scrollY >= scrollableHeight * 0.5) {
-                hasTriggeredPopupRef.current = true;
-                setWaitlistModalOpen(true);
-                try {
-                    sessionStorage.setItem(WAITLIST_DISMISSED_KEY, 'true');
-                } catch {
-                    // Ignore storage access errors
-                }
-            }
-        };
-
-        window.addEventListener('scroll', handleScroll, { passive: true });
-        return () => window.removeEventListener('scroll', handleScroll);
-    }, [waitlistEmail]);
+        setWaitlistModalOpen(true);
+    }, []);
 
     const handleJoinWaitlist = (email: string) => {
         setWaitlistEmail(email);
-        hasTriggeredPopupRef.current = true;
     };
 
     const handleCloseWaitlistModal = () => {
         setWaitlistModalOpen(false);
-        hasTriggeredPopupRef.current = true;
     };
 
     const handleMessageSeller = (listing: SampleListing) => {

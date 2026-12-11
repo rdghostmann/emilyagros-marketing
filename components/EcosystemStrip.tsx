@@ -111,7 +111,7 @@ const EcosystemStrip = ({
                     : "border-gray-100 hover:border-green-200"
                 }`}
               >
-                <div className="relative aspect-[5/4] overflow-hidden bg-gray-100">
+                <div className="relative aspect-5/4 overflow-hidden bg-gray-100">
                   <Image
                     src={category.image}
                     alt={category.label}
@@ -120,7 +120,7 @@ const EcosystemStrip = ({
                     className="object-cover transition-transform duration-500 group-hover:scale-110"
                   />
 
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
+                  <div className="absolute inset-0 bg-linear-to-t from-black/30 to-transparent" />
 
                   {isActive && (
                     <span className="absolute right-2 top-2 rounded-full bg-green-600 px-2 py-1 text-[10px] font-semibold text-white">
@@ -129,7 +129,7 @@ const EcosystemStrip = ({
                   )}
                 </div>
 
-                <div className="flex min-h-[58px] items-center justify-between gap-2 px-3 py-3">
+                <div className="flex min-h-14.5 items-center justify-between gap-2 px-3 py-3">
                   <span className="text-sm font-semibold text-gray-800 transition-colors group-hover:text-green-700">
                     {category.label}
                   </span>
