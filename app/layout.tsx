@@ -6,7 +6,7 @@ import Head from "next/head";
 import "./globals.css"
 import ScrollToTopButton from "@/components/ScrollToTopButton/ScrollToTopButton"
 import { Footer } from "@/components/footer"
-import { Navbar } from "@/components/Navbar"
+import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
   title: "EmilyAgros – Nigeria's #1 Agro Marketplace",
