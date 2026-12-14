@@ -117,7 +117,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`w-full font-sans ${GeistSans.variable} ${GeistMono.variable}`}
         cz-shortcut-listen="true" >
-        <BrowserProtection />
+        {/* <BrowserProtection /> */}
         <SnowfallEffect />
         <Navbar />
         <main>{children}</main>
