@@ -95,9 +95,9 @@ export const GENERATED_IMAGES = {
 
 export const HERO_MEDIA_CONFIG = {
   /** Drop in an MP4/WebM farmland video URL (e.g. '/media/farmland.mp4') */
-  // videoUrl: '/assets/Drone_animating_vineyard_landscape_2e09cb0d.mp4',
+  videoUrl: '/assets/Drone_animating_vineyard_landscape_2e09cb0d.mp4',
   /** Or drop in an animated farmland GIF URL (e.g. '/media/farmland.gif') */
-  // gifUrl: '/assets/Drone_animating_vineyard_landscape_2e09cb0d.gif',
+  gifUrl: '/assets/Drone_animating_vineyard_landscape_2e09cb0d.gif',
   /** High-resolution farmland poster/fallback image */
   fallbackImage: GENERATED_IMAGES.heroFarm,
   alt: 'Sunlit green farmland rows, pastures, and grazing livestock',
