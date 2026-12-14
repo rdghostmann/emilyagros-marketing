@@ -1,4 +1,4 @@
-
+// Navbar.tsx
 "use client";
 import { useEffect, useState } from 'react';
 import { Menu, Sprout, X } from 'lucide-react';

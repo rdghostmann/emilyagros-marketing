@@ -10,6 +10,7 @@ import {
   X,
 } from 'lucide-react';
 import { CONTACT_INFO } from '../data/marketplaceData';
+import Link from 'next/link';
 
 export type PolicyDocType =
   | 'privacy'
@@ -53,7 +54,7 @@ export function Footer() {
       <div className="max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-black/[0.06]">
           <div className="lg:col-span-4">
-            <a
+            <Link
               href="#top"
               className="inline-flex items-center gap-2.5 font-display text-xl font-bold tracking-tight text-[#292929]"
             >
@@ -61,7 +62,7 @@ export function Footer() {
                 <Sprout className="h-4 w-4" aria-hidden="true" />
               </span>
               <span>EmilyAgros</span>
-            </a>
+            </Link>
             <p className="mt-4 text-[13.5px] leading-relaxed text-[#737373] max-w-xs">
               Connecting buyers and sellers across livestock, animal feeds,
               veterinary medicines, fresh produce, and agricultural supplies.
@@ -228,22 +229,22 @@ export function Footer() {
         <div className="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-[12.5px] text-[#858585]">
           <p>© {currentYear} EmilyAgros. All rights reserved.</p>
           <div className="flex items-center gap-5">
-            <a
+            <Link
               href="/privacy"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-[#292929] transition-colors cursor-pointer"
             >
               Privacy
-            </a>
-            <a
+            </Link>
+            <Link
               href="/terms"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-[#292929] transition-colors cursor-pointer"
             >
               Terms
-            </a>
+            </Link>
           </div>
         </div>
       </div>
