@@ -1,4 +1,4 @@
-// HeroSection.tsx
+// HeroSection2.tsx
 import { ArrowUpRight, Sparkles } from 'lucide-react';
 import { motion, useReducedMotion } from "framer-motion";
 import { HERO_MEDIA_CONFIG } from '../../data/marketplaceData';
@@ -28,7 +28,7 @@ function CollaborateButton({
   );
 }
 
-export function HeroSection() {
+export function HeroSection2() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
