@@ -3,6 +3,7 @@ import { ArrowUpRight, Sparkles } from 'lucide-react';
 import { motion, useReducedMotion } from "framer-motion";
 import { HERO_MEDIA_CONFIG } from '../../data/marketplaceData';
 import Link from 'next/link';
+import Image from 'next/image';
 
 function CollaborateButton({
   className = '',
@@ -34,10 +35,52 @@ export function HeroSection() {
   return (
     <section
       id="top"
-      className="relative overflow-hidden bg-background pt-14 sm:pt-20 lg:pt-24"
+      className="relative isolate flex h-screen items-center justify-center overflow-hidden bg-black"
     >
-      {/* Centered Editorial Copy Block */}
-      <div className="relative z-20 mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 text-center">
+      {/* Full-bleed farmland media background */}
+      <div
+        data-media-slot="farmland-video-gif-placeholder"
+        className="absolute inset-0 z-0 overflow-hidden"
+      >
+        {HERO_MEDIA_CONFIG.videoUrl ? (
+          <video
+            src={HERO_MEDIA_CONFIG.videoUrl}
+            poster={HERO_MEDIA_CONFIG.fallbackImage}
+            autoPlay={!shouldReduceMotion}
+            loop
+            muted
+            playsInline
+            aria-label={HERO_MEDIA_CONFIG.alt}
+            className="h-full w-full object-cover object-center"
+          />
+        ) : HERO_MEDIA_CONFIG.gifUrl ? (
+          <Image
+            src={HERO_MEDIA_CONFIG.gifUrl}
+            alt={HERO_MEDIA_CONFIG.alt}
+            width={480}
+            height={270}
+            referrerPolicy="no-referrer"
+            className="h-full w-full object-cover object-center"
+          />
+        ) : (
+          <motion.img
+            src={HERO_MEDIA_CONFIG.fallbackImage}
+            alt={HERO_MEDIA_CONFIG.alt}
+            referrerPolicy="no-referrer"
+            initial={shouldReduceMotion ? false : { scale: 1.04 }}
+            animate={shouldReduceMotion ? undefined : { scale: 1 }}
+            transition={{ duration: 1.6, ease: [0.16, 1, 0.3, 1] }}
+            className="h-full w-full object-cover object-center"
+          />
+        )}
+      </div>
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 z-10 bg-gradient-to-b from-black/55 via-black/60 to-black/70"
+      />
+
+      {/* Centered hero copy and calls to action */}
+      <div className="relative z-20 mx-auto w-full max-w-5xl px-4 text-center sm:px-6 lg:px-8">
         <motion.div
           initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
@@ -50,18 +93,18 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-2 rounded-full mb-6 md:mb-8"
+            className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-white backdrop-blur-sm md:mb-8"
           >
-            <Sparkles className="w-4 h-4" />
+            <Sparkles className="h-4 w-4" />
             <span className="text-xs md:text-sm font-medium">Nigeria's Fastest-Growing Agro Marketplace</span>
           </motion.div>
 
-          <h1 className="mx-auto max-w-4xl font-display text-[clamp(2.35rem,5vw,4.25rem)] font-bold tracking-tight text-foreground leading-[1.06] text-balance">
+          <h1 className="mx-auto max-w-4xl font-display text-[clamp(2.35rem,5vw,4.25rem)] font-bold leading-[1.06] tracking-tight text-balance text-white">
             {/* Growing Agriculture. Connecting Markets. */}
             Buy Smarter. Sell Better. Grow Together
           </h1>
 
-          <p className="mx-auto max-w-xl text-sm sm:text-base lg:text-lg leading-relaxed text-muted-foreground">
+          <p className="mx-auto max-w-xl text-sm leading-relaxed text-white/85 sm:text-base lg:text-lg">
             EmilyAgros connects farmers, livestock owners, and agricultural suppliers in one mobile marketplace—discover products, negotiate directly, and grow your agribusiness.
           </p>
 
@@ -95,54 +138,6 @@ export function HeroSection() {
 
           </div>
         </motion.div>
-      </div>
-
-      {/* Full-Bleed Farmland Media / Video / GIF Background Slot */}
-      <div
-        data-media-slot="farmland-video-gif-placeholder"
-        className="relative -mt-6 sm:-mt-10 lg:-mt-14 h-[320px] sm:h-[430px] lg:h-[520px] w-full overflow-hidden"
-      >
-        {/* Seamless top mist gradient dissolving background into farmland horizon */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 top-0 z-10 h-28 sm:h-40 bg-gradient-to-b from-background via-background/85 to-transparent"
-        />
-
-        {HERO_MEDIA_CONFIG.videoUrl ? (
-          <video
-            src={HERO_MEDIA_CONFIG.videoUrl}
-            poster={HERO_MEDIA_CONFIG.fallbackImage}
-            autoPlay={!shouldReduceMotion}
-            loop
-            muted
-            playsInline
-            aria-label={HERO_MEDIA_CONFIG.alt}
-            className="h-full w-full object-cover object-center"
-          />
-        ) : HERO_MEDIA_CONFIG.gifUrl ? (
-          <img
-            src={HERO_MEDIA_CONFIG.gifUrl}
-            alt={HERO_MEDIA_CONFIG.alt}
-            referrerPolicy="no-referrer"
-            className="h-full w-full object-cover object-center"
-          />
-        ) : (
-          <motion.img
-            src={HERO_MEDIA_CONFIG.fallbackImage}
-            alt={HERO_MEDIA_CONFIG.alt}
-            referrerPolicy="no-referrer"
-            initial={shouldReduceMotion ? false : { scale: 1.04 }}
-            animate={shouldReduceMotion ? undefined : { scale: 1 }}
-            transition={{ duration: 1.6, ease: [0.16, 1, 0.3, 1] }}
-            className="h-full w-full object-cover object-center"
-          />
-        )}
-
-        {/* Subtle bottom edge vignette for clean transition into editorial band */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 bottom-0 z-10 h-16 bg-gradient-to-t from-black/15 to-transparent"
-        />
       </div>
     </section>
 
