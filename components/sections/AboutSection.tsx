@@ -20,7 +20,7 @@ interface AboutSectionProps {
 }
 
 const ABOUT_CARDS = [
-    {
+  {
     id: "mission",
     title: "Our Mission",
     description:
@@ -28,7 +28,7 @@ const ABOUT_CARDS = [
     icon: Leaf,
     variant: "muted",
   },
-   {
+  {
     id: "community",
     title: "Community First",
     description:
@@ -51,7 +51,7 @@ const ABOUT_CARDS = [
   },
   {
     id: "connections",
-    title: "Direct Connections",
+    title: "Business Growth",
     description:
       "Connect with sellers, discuss products, negotiate prices, and build lasting agricultural business relationships.",
     icon: Handshake,
@@ -60,7 +60,7 @@ const ABOUT_CARDS = [
   },
   // {
   //   id: "growth",
-  //   title: "Business Growth",
+  // title: "Direct Connections",
   //   description:
   //     "Reach regional buyers, collect customer reviews, grow followers, and manage your agricultural business.",
   //   icon: TrendingUp,
@@ -68,7 +68,7 @@ const ABOUT_CARDS = [
   //   footerText: "Storefront & wallet tools",
   // },
 
- 
+
 ] as const;
 
 export function AboutSection({ onSelectCategory }: AboutSectionProps) {
@@ -123,21 +123,19 @@ export function AboutSection({ onSelectCategory }: AboutSectionProps) {
                   delay: index * 0.06,
                   ease: [0.16, 1, 0.3, 1],
                 }}
-                className={`flex flex-col justify-between gap-6 rounded-2xl border border-border p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg sm:p-8 ${
-                  card.variant === "muted"
+                className={`flex flex-col justify-between gap-6 rounded-2xl border border-border p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg sm:p-8 ${card.variant === "muted"
                     ? "bg-muted/45"
                     : "bg-card"
-                }`}
+                  }`}
               >
                 <div className="space-y-4">
                   <div
-                    className={`inline-flex h-11 w-11 items-center justify-center rounded-xl ${
-                      card.variant === "primary"
+                    className={`inline-flex h-11 w-11 items-center justify-center rounded-xl ${card.variant === "primary"
                         ? "bg-primary/10 text-primary"
                         : card.id === "community"
                           ? "bg-secondary/15 text-secondary"
                           : "bg-primary/10 text-primary"
-                    }`}
+                      }`}
                   >
                     <Icon
                       className="h-5 w-5"
@@ -154,7 +152,7 @@ export function AboutSection({ onSelectCategory }: AboutSectionProps) {
                   </p>
                 </div>
 
-             
+
               </motion.article>
             );
           })}

@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { CONTACT_INFO } from '../data/marketplaceData';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export type PolicyDocType =
   | 'privacy'
@@ -54,14 +55,25 @@ export function Footer() {
       <div className="max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-black/[0.06]">
           <div className="lg:col-span-4">
+
+            {/* BRAND */}
             <Link
-              href="#top"
-              className="inline-flex items-center gap-2.5 font-display text-xl font-bold tracking-tight text-[#292929]"
+              href="/#top"
+              aria-label="EmilyAgros homepage"
+              className="flex shrink-0 items-center gap-2"
             >
-              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#16A34A] text-white">
-                <Sprout className="h-4 w-4" aria-hidden="true" />
+              <Image
+                src="/logo.png"
+                alt="EmilyAgros logo"
+                width={56}
+                height={56}
+                priority
+                className="h-12 w-12 md:h-14 md:w-14 object-contain"
+              />
+
+              <span className="text-xl md:text-2xl font-bold tracking-tight text-primary hover:text-primary/90 transition-colors duration-300">
+                EmilyAgros
               </span>
-              <span>EmilyAgros</span>
             </Link>
             <p className="mt-4 text-[13.5px] leading-relaxed text-[#737373] max-w-xs">
               Connecting buyers and sellers across livestock, animal feeds,
@@ -192,8 +204,9 @@ export function Footer() {
 
               {/* Social Icons */}
               <li className="pt-2 flex items-center gap-2.5">
-                <a
-                  href="#contact"
+                <Link
+                  href="https://www.instagram.com/emily.agros"
+                  // href="#contact"
                   onClick={(e) => {
                     e.preventDefault();
                     scrollTo('#contact');
@@ -202,9 +215,9 @@ export function Footer() {
                   className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-black/[0.08] bg-[#F7F8F6] text-[#525252] hover:bg-[#16A34A] hover:border-[#16A34A] hover:text-white transition-colors"
                 >
                   <Instagram className="h-4 w-4" aria-hidden="true" />
-                </a>
-                <a
-                  href="#contact"
+                </Link>
+                <Link
+                  href="https://www.facebook.com/share/17M6ZPmHcd/"
                   onClick={(e) => {
                     e.preventDefault();
                     scrollTo('#contact');
@@ -220,7 +233,7 @@ export function Footer() {
                   >
                     <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
                   </svg>
-                </a>
+                </Link>
               </li>
             </ul>
           </div>

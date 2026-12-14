@@ -41,7 +41,8 @@ export function Navbar() {
 
   return (
     <header
-      className="sticky top-0 z-50 bg-background/80 backdrop-blur-sm border-b border-transparent"
+      className="z-50 bg-background/80 backdrop-blur-sm border-b border-transparent"
+      // className="sticky top-0 z-50 bg-background/80 backdrop-blur-sm border-b border-transparent"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between gap-8">
