@@ -58,8 +58,8 @@ export function Navbar() {
                 transition-colors duration-300
                 ${
                   isScrolled || mobileMenuOpen
-                    ? "text-primary"
-                    : "text-primary/90 hover:text-primary transition-colors duration-300"
+                    ? "text-primary hover:text-primary/90 transition-colors duration-300"
+                    : "text-primary hover:text-primary/90 transition-colors duration-300"
                 }
               `}
             >
