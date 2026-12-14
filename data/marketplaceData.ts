@@ -100,8 +100,16 @@ export const HERO_MEDIA_CONFIG = {
   gifUrl: '/assets/Drone_animating_vineyard_landscape_2e09cb0d.gif',
   /** High-resolution farmland poster/fallback image */
   fallbackImage: GENERATED_IMAGES.heroFarm,
+  desktopVideoUrl:
+    '/assets/Floating_agricultural_island_ani…_84e8b790.mp4',
+  mobileVideoUrl:
+    '/assets/Floating_agricultural_island_ani…_7f387c1e.mp4',
   alt: 'Sunlit green farmland rows, pastures, and grazing livestock',
+  alt0: 'Floating agricultural island ecosystem illustrating connected farms, crops, and livestock markets across Nigeria',
+
 } as const;
+
+
 
 export const STORE_CONFIG = {
   googlePlayUrl: 'https://play.google.com/store',

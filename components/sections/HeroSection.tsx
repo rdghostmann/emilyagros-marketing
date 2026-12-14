@@ -95,8 +95,8 @@ export function HeroSection() {
             transition={{ duration: 0.5 }}
             className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-white backdrop-blur-sm md:mb-8"
           >
-            <Sparkles className="h-4 w-4" />
-            <span className="text-xs md:text-sm font-medium">Nigeria's Fastest-Growing Agro Marketplace</span>
+            <Sparkles className="h-3 w-3 xl:h-4 xl:2-4" />
+            <span className="text-[9px] md:text-xs font-medium">Nigeria's Fastest-Growing Agro Marketplace</span>
           </motion.div>
 
           <h1 className="mx-auto max-w-4xl font-display text-[clamp(2.35rem,5vw,4.25rem)] font-bold leading-[1.06] tracking-tight text-balance text-white">

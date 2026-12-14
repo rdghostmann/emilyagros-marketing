@@ -18,7 +18,7 @@ function GetStartedBtn({
     <button
       type="button"
       onClick={onClick}
-      className={`group relative inline-flex h-10 w-fit items-center overflow-hidden rounded-full bg-primary text-primary-foreground p-1 ps-4 pe-12 text-sm font-medium transition-all duration-500 hover:ps-12 hover:pe-4 cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${className}`}
+      className={`group relative hidden xl:inline-flex h-10 w-fit items-center overflow-hidden rounded-full bg-primary text-primary-foreground p-1 ps-4 pe-12 text-sm font-medium transition-all duration-500 hover:ps-12 hover:pe-4 cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${className}`}
     >
       <span className="relative z-10 transition-all duration-500">
         Get Started
@@ -87,7 +87,7 @@ export function Navbar() {
           {/* Zone 3: Primary Action + Mobile Drawer Toggle */}
           <div className="flex items-center gap-3 shrink-0">
             <GetStartedBtn
-              className="hidden sm:inline-flex"
+              className=""
               onClick={() => {
                 window.location.hash = 'download';
               }}

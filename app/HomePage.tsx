@@ -22,6 +22,7 @@ import { SampleListing } from '@/data/marketplaceData';
 import { MotionConfig } from 'framer-motion';
 import Link from 'next/link';
 import { WaitlistModal } from '@/components/WaitlistModal';
+import { HeroSection2 } from '@/components/sections/HeroSection2';
 
 export default function App() {
     const [listingFilter, setListingFilter] = useState<ListingFilter>('all');
@@ -63,7 +64,8 @@ export default function App() {
                 {/* <Navbar /> */}
 
                 <main id="main-content" className="flex-1">
-                    <HeroSection />
+                    {/* <HeroSection /> */}
+                    <HeroSection2 />
                     <ImpactSection />
                     <AboutSection onSelectCategory={setListingFilter} />
                     <MarketplaceCategories onSelectCategory={setListingFilter} />
