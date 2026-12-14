@@ -58,15 +58,15 @@ const ABOUT_CARDS = [
     variant: "muted",
     footerText: "In-app buyer & seller chat",
   },
-  {
-    id: "growth",
-    title: "Business Growth",
-    description:
-      "Reach regional buyers, collect customer reviews, grow followers, and manage your agricultural business.",
-    icon: TrendingUp,
-    variant: "default",
-    footerText: "Storefront & wallet tools",
-  },
+  // {
+  //   id: "growth",
+  //   title: "Business Growth",
+  //   description:
+  //     "Reach regional buyers, collect customer reviews, grow followers, and manage your agricultural business.",
+  //   icon: TrendingUp,
+  //   variant: "default",
+  //   footerText: "Storefront & wallet tools",
+  // },
 
  
 ] as const;
