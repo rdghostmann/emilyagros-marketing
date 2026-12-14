@@ -1,4 +1,4 @@
-
+// AppShowcase.tsx
 "use client";
 
 import { useEffect, useState } from "react";
@@ -19,6 +19,7 @@ import { APP_SCREENS } from "../../data/marketplaceData";
 import { AppScreenView } from "../AppScreenViews";
 import { SectionHeading } from "../SectionHeading";
 import { PhoneMockup } from "../PhoneMockup";
+import Link from "next/link";
 
 export function AppShowcase() {
   const shouldReduceMotion = useReducedMotion();
@@ -109,13 +110,13 @@ export function AppShowcase() {
               ))}
             </div>
 
-            <a
+            <Link
               href="#download"
               className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md"
             >
               Explore the App
               <ChevronRight className="h-4 w-4" />
-            </a>
+            </Link>
           </div>
 
           {/* COLUMN 2 — App Screen Selector */}

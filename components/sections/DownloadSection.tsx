@@ -5,6 +5,7 @@ import { AppScreenView } from '../AppScreenViews';
 import { PhoneMockup } from '../PhoneMockup';
 import { SectionHeading } from '../SectionHeading';
 import { StoreDownloadButtons } from '../StoreDownloadButtons';
+import Image from 'next/image';
 
 interface DownloadSectionProps {
   onSelectStore?: (store: 'google-play' | 'app-store') => void;
@@ -82,15 +83,23 @@ export function DownloadSection({ onSelectStore }: DownloadSectionProps) {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-                className="w-[275px] sm:w-[295px]"
+                className=""
               >
-                <PhoneMockup
+                <Image
+                  src="/assets/images/82b4af1b-1eb9-404e-8ea1-2cadba22b860.png"
+                  alt="EmilyAgros mobile app preview"
+                  width={1254}
+                  height={1254}
+                  className="w-full h-auto rounded-2xl shadow-lg"
+                  priority
+                  />
+                {/* <PhoneMockup
                   className="w-full"
                   screenClassName="bg-white h-[500px]"
                   label="EmilyAgros mobile home feed preview"
                 >
                   <AppScreenView screenId="home" />
-                </PhoneMockup>
+                </PhoneMockup> */}
               </motion.div>
             </div>
           </div>

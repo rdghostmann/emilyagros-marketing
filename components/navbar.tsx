@@ -1,11 +1,35 @@
 // Navbar.tsx
 "use client";
 import { useEffect, useState } from 'react';
-import { Menu, Sprout, X } from 'lucide-react';
+import { ArrowUpRight, Menu, Sprout, X } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { NAV_LINKS } from '../data/marketplaceData';
 import Image from 'next/image';
 import Link from 'next/link';
+
+function GetStartedBtn({
+  className = '',
+  onClick,
+}: {
+  className?: string;
+  onClick?: () => void;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      className={`group relative inline-flex h-10 w-fit items-center overflow-hidden rounded-full bg-primary text-primary-foreground p-1 ps-4 pe-12 text-sm font-medium transition-all duration-500 hover:ps-12 hover:pe-4 cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${className}`}
+    >
+      <span className="relative z-10 transition-all duration-500">
+        Get Started
+      </span>
+
+      <span className="absolute right-1 flex size-8 items-center justify-center rounded-full bg-background text-foreground transition-all duration-500 group-hover:right-[calc(100%-36px)] group-hover:rotate-45">
+        <ArrowUpRight size={16} aria-hidden="true" />
+      </span>
+    </button>
+  );
+}
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -85,12 +109,12 @@ export function Navbar() {
 
           {/* Zone 3: Primary Action + Mobile Drawer Toggle */}
           <div className="flex items-center gap-3 shrink-0">
-            <Link
-              href="#download"
-              className="hidden sm:inline-flex items-center justify-center rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-all duration-200 hover:bg-primary/90 hover:-translate-y-0.5 whitespace-nowrap shrink-0 min-h-[40px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-            >
-              Get Started
-            </Link>
+            <GetStartedBtn
+              className="hidden sm:inline-flex"
+              onClick={() => {
+                window.location.hash = 'download';
+              }}
+            />
 
             <button
               type="button"
