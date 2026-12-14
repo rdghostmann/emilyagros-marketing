@@ -6,9 +6,8 @@ import Head from "next/head";
 import "./globals.css"
 import ScrollToTopButton from "@/components/ScrollToTopButton/ScrollToTopButton"
 import { Footer } from "@/components/footer"
-import Navbar from "@/components/Navbar";
-import BrowserProtection from "@/components/BrowserProtection";
 import SnowfallEffect from "@/components/SnowfallEffect";
+import Navbar from "@/components/Navbar";
 
 
 export const metadata: Metadata = {
