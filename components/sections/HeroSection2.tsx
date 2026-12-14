@@ -204,7 +204,7 @@ export function HeroSection2({
             type="button"
             onClick={toggleDesktopPlayback}
             aria-label={isPlaying ? 'Pause background video' : 'Play background video'}
-            className="absolute bottom-6 right-8 z-20 inline-flex items-center gap-2 rounded-full border border-white/20 bg-[#09160E]/70 px-3.5 py-2 text-xs font-medium text-white/90 backdrop-blur-sm transition-colors hover:bg-[#09160E]/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white cursor-pointer whitespace-nowrap shrink-0"
+            className="hidden absolute bottom-6 right-8 z-20 inline-flex items-center gap-2 rounded-full border border-white/20 bg-[#09160E]/70 px-3.5 py-2 text-xs font-medium text-white/90 backdrop-blur-sm transition-colors hover:bg-[#09160E]/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white cursor-pointer whitespace-nowrap shrink-0"
           >
             {isPlaying ? (
               <>
@@ -259,7 +259,7 @@ export function HeroSection2({
         </div>
 
         {/* Below Stacked Text Block */}
-        <div className="px-5 pt-4 pb-12 sm:px-8 sm:pt-6 sm:pb-14">
+        <div className="px-5 pt-4 pb-12 sm:px-8 sm:pt-6 sm:pb-14 bg-[#09160E] ">
           <motion.div
             initial={shouldReduceMotion ? false : { opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
