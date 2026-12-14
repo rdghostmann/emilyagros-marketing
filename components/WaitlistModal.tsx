@@ -70,7 +70,7 @@ export function WaitlistModal({
             <div id="waitlist-modal-heading">
               <SectionHeading
                 align="center"
-                eyebrow="App Waitlist"
+                eyebrow="EmilyAgros Waitlist"
                 title="Get News and Updates on EmilyAgros."
                 description="Enter your email address to receive launch updates, marketplace news, and early-access notices."
               />
@@ -89,7 +89,7 @@ export function WaitlistModal({
               <button
                 type="button"
                 onClick={onClose}
-                className="mt-5 text-[13px] font-medium text-[#858585] hover:text-[#292929] transition-colors cursor-pointer"
+                className="hidden mt-5 text-[13px] font-medium text-[#858585] hover:text-[#292929] transition-colors cursor-pointer"
               >
                 No thanks, continue browsing
               </button>
