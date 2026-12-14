@@ -7,7 +7,7 @@ import { NAV_LINKS } from '../data/marketplaceData';
 import Image from 'next/image';
 import Link from 'next/link';
 
-export default function Navbar() {
+export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const shouldReduceMotion = useReducedMotion();
