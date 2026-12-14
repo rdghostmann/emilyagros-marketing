@@ -73,7 +73,7 @@ export function DownloadSection({ onSelectStore }: DownloadSectionProps) {
               )}
 
               <p className="mt-5 text-[13px] text-muted-foreground">
-                Available for Android and iOS devices · Synced with your EmilyAgros account
+                Available for Android and iOS devices
               </p>
             </div>
 

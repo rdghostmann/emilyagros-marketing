@@ -1,7 +1,7 @@
 // Navbar.tsx
 "use client";
-import { useEffect, useState } from 'react';
-import { ArrowUpRight, Menu, Sprout, X } from 'lucide-react';
+import { useState } from 'react';
+import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { NAV_LINKS } from '../data/marketplaceData';
 import Image from 'next/image';
@@ -32,18 +32,8 @@ function GetStartedBtn({
 }
 
 export function Navbar() {
-  const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const shouldReduceMotion = useReducedMotion();
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 18);
-    };
-    handleScroll();
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
 
   const handleLinkClick = () => {
     setMobileMenuOpen(false);
@@ -51,11 +41,7 @@ export function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 z-50 transition-colors duration-200 ${
-        isScrolled
-          ? 'bg-background/95 backdrop-blur-md border-b border-border shadow-[0_1px_12px_rgba(20,40,25,0.05)]'
-          : 'bg-background/80 backdrop-blur-sm border-b border-transparent'
-      }`}
+      className="sticky top-0 z-50 bg-background/80 backdrop-blur-sm border-b border-transparent"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between gap-8">
@@ -76,17 +62,7 @@ export function Navbar() {
               className="h-12 w-12 md:h-14 md:w-14 object-contain"
             />
 
-            <span
-              className={`
-                text-xl md:text-2xl font-bold tracking-tight
-                transition-colors duration-300
-                ${
-                  isScrolled || mobileMenuOpen
-                    ? "text-primary hover:text-primary/90 transition-colors duration-300"
-                    : "text-primary hover:text-primary/90 transition-colors duration-300"
-                }
-              `}
-            >
+            <span className="text-xl md:text-2xl font-bold tracking-tight text-primary hover:text-primary/90 transition-colors duration-300">
               EmilyAgros
             </span>
           </Link>
