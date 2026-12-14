@@ -70,7 +70,7 @@ export function WaitlistModal({
             <div id="waitlist-modal-heading">
               <SectionHeading
                 align="center"
-                eyebrow="Project Waitlist"
+                eyebrow="App Waitlist"
                 title="Get News and Updates on EmilyAgros."
                 description="Enter your email address to receive launch updates, marketplace news, and early-access notices."
               />
